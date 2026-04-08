@@ -8,7 +8,7 @@ I enjoy Competitive Programming, and i wish to start working on more prjects to 
 I come from a small town, and my parents come from even smaller towns, despite this i'm very proud of my heritage. In regards to what i'm good at, i'm still figuring it out, i'm not good at managing my time and all my attention has been drawn to university work. I wish to focus on other aspects of my life and specially work more on projects that turn me into a good Full-Stack developper
 
 ## Technologies I Know
-- Programming Languages: [Python, Java, ]
+- Programming Languages: [Python, Java]
 - Databases: [MySQL, MongoDB]
 - Tools & Platforms: [Git, GitHub, Linux, VS Code]
 
