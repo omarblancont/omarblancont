@@ -5,7 +5,6 @@ I'm a systems engineering student at Colombia National University. I like One Pi
 I enjoy Competitive Programming, and i wish to start working on more prjects to sharpen my skills in all programming areas. 
 
 ## Description
-[Add a slightly more detailed description of who you are, what you do, and what visitors can expect from your GitHub profile.]
 I come from a small town, and my parents come from even smaller towns, despite this i'm very proud of my heritage. In regards to what i'm good at, i'm still figuring it out, i'm not good at managing my time and all my attention has been drawn to university work. I wish to focus on other aspects of my life and specially work more on projects that turn me into a good Full-Stack developper
 
 ## Technologies I Know
